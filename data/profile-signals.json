@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:33:09.092Z",
+  "generatedAt": "2026-12-04T04:28:55.911Z",
   "username": "kavya-jain14",
   "repositoryScope": "public, owned, non-fork repositories",
   "languageRepositoryCount": 20,
@@ -111,23 +111,23 @@
     },
     {
       "label": "FRONTEND",
-      "value": 0.8409234706880409
+      "value": 0.8409354365075854
     },
     {
       "label": "BACKEND",
-      "value": 0.8314800419959083
+      "value": 0.8314847504248746
     },
     {
       "label": "DATA",
-      "value": 0.7771802628421429
+      "value": 0.7771889927058075
     },
     {
       "label": "RELIABILITY",
-      "value": 0.7854928154804297
+      "value": 0.785493312027719
     },
     {
       "label": "AI FLOW",
-      "value": 0.6849229343279791
+      "value": 0.684938032417228
     }
   ],
   "projectSignals": [
@@ -137,8 +137,8 @@
       "pushedAt": "2026-10-30T04:42:59Z",
       "commitCount": 10,
       "languageBytes": 423866,
-      "ageDays": 34,
-      "signal": 0.8011288378066751
+      "ageDays": 35,
+      "signal": 0.7999589162772354
     },
     {
       "id": "trishul",
@@ -146,8 +146,8 @@
       "pushedAt": "2026-10-25T19:09:42Z",
       "commitCount": 29,
       "languageBytes": 746267,
-      "ageDays": 38,
-      "signal": 0.9328461930588219
+      "ageDays": 39,
+      "signal": 0.9316975156455702
     },
     {
       "id": "mira",
@@ -155,8 +155,8 @@
       "pushedAt": "2026-10-30T04:45:01Z",
       "commitCount": 27,
       "languageBytes": 245448,
-      "ageDays": 34,
-      "signal": 0.9083560066740152
+      "ageDays": 35,
+      "signal": 0.9071860782613362
     },
     {
       "id": "socrates",
@@ -164,8 +164,8 @@
       "pushedAt": "2026-07-24T16:30:25Z",
       "commitCount": 5,
       "languageBytes": 249415,
-      "ageDays": 131,
-      "signal": 0.6282434498953
+      "ageDays": 132,
+      "signal": 0.6274641424810392
     },
     {
       "id": "counselflow",
@@ -173,8 +173,8 @@
       "pushedAt": "2026-10-30T04:46:44Z",
       "commitCount": 9,
       "languageBytes": 588185,
-      "ageDays": 34,
-      "signal": 0.7952199531542243
+      "ageDays": 35,
+      "signal": 0.7940500189302546
     },
     {
       "id": "papertrade",
@@ -182,8 +182,8 @@
       "pushedAt": "2026-10-30T04:43:03Z",
       "commitCount": 35,
       "languageBytes": 475183,
-      "ageDays": 34,
-      "signal": 0.9521262163040477
+      "ageDays": 35,
+      "signal": 0.9509562945489286
     }
   ],
   "metrics": {
