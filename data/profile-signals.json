@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:21:46.291Z",
+  "generatedAt": "2026-12-16T14:32:11.105Z",
   "username": "kavya-jain14",
   "repositoryScope": "public, owned, non-fork repositories",
   "languageRepositoryCount": 21,
@@ -111,23 +111,23 @@
     },
     {
       "label": "FRONTEND",
-      "value": 0.8410645191888773
+      "value": 0.8410713668101082
     },
     {
       "label": "BACKEND",
-      "value": 0.8315355420355619
+      "value": 0.8315382363887136
     },
     {
       "label": "DATA",
-      "value": 0.7772831664779121
+      "value": 0.7772881622061392
     },
     {
       "label": "RELIABILITY",
-      "value": 0.7854986684022955
+      "value": 0.7854989525394585
     },
     {
       "label": "AI FLOW",
-      "value": 0.6851009088132382
+      "value": 0.6851095493385977
     }
   ],
   "projectSignals": [
@@ -138,7 +138,7 @@
       "commitCount": 10,
       "languageBytes": 423866,
       "ageDays": 47,
-      "signal": 0.7875319719631623
+      "signal": 0.786882487677204
     },
     {
       "id": "trishul",
@@ -146,8 +146,8 @@
       "pushedAt": "2026-10-25T19:09:42Z",
       "commitCount": 29,
       "languageBytes": 746267,
-      "ageDays": 51,
-      "signal": 0.9194962270205572
+      "ageDays": 52,
+      "signal": 0.9188585364483535
     },
     {
       "id": "mira",
@@ -156,7 +156,7 @@
       "commitCount": 27,
       "languageBytes": 245448,
       "ageDays": 47,
-      "signal": 0.8947590608332746
+      "signal": 0.8941095727260725
     },
     {
       "id": "socrates",
@@ -164,8 +164,8 @@
       "pushedAt": "2026-07-24T16:30:25Z",
       "commitCount": 5,
       "languageBytes": 249415,
-      "ageDays": 144,
-      "signal": 0.6191863139285548
+      "ageDays": 145,
+      "signal": 0.618753679852887
     },
     {
       "id": "counselflow",
@@ -174,7 +174,7 @@
       "commitCount": 9,
       "languageBytes": 588185,
       "ageDays": 47,
-      "signal": 0.7816229397744744
+      "signal": 0.7809734484411224
     },
     {
       "id": "papertrade",
@@ -183,7 +183,7 @@
       "commitCount": 35,
       "languageBytes": 475183,
       "ageDays": 47,
-      "signal": 0.9385293478376823
+      "signal": 0.9378798634264377
     }
   ],
   "metrics": {
@@ -194,9 +194,9 @@
       "flagshipSystems": 4
     },
     "previous": {
-      "publicRepos": 21,
-      "contributions": 483,
-      "activeWeeks": 34,
+      "publicRepos": 22,
+      "contributions": 486,
+      "activeWeeks": 35,
       "flagshipSystems": 4
     }
   }
