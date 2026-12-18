@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- GENERATED:STATUS:START -->
-<p align="center"><a href="https://github.com/kavya-jain14/PAPER_TRADE/commit/79a14ed3b9e6c3d7fd1c46d6f93c29629442dd18" title="Latest default-branch activity across 6 selected repositories; all authors. 0 commits in the last 7 days through 2026-12-17T09:59:56.936Z."><code>$ open to software engineering internships · latest work: PAPERTRADE</code></a></p>
+<p align="center"><a href="https://github.com/kavya-jain14/PAPER_TRADE/commit/79a14ed3b9e6c3d7fd1c46d6f93c29629442dd18" title="Latest default-branch activity across 6 selected repositories; all authors. 0 commits in the last 7 days through 2026-12-18T09:46:59.844Z."><code>$ open to software engineering internships · latest work: PAPERTRADE</code></a></p>
 <!-- GENERATED:STATUS:END -->
 
 <picture>
@@ -226,20 +226,20 @@
 
 <!-- GENERATED:TOOLBOX:START -->
 <p align="center">
-  <img src="./assets/toolbox/typescript.svg" width="72" height="72" alt="TypeScript" title="TypeScript · 68.2% · 2.6 MB">
-  <img src="./assets/toolbox/javascript.svg" width="72" height="72" alt="JavaScript" title="JavaScript · 17.1% · 661.3 KB">
-  <img src="./assets/toolbox/css.svg" width="72" height="72" alt="CSS" title="CSS · 10.6% · 408.1 KB">
-  <img src="./assets/toolbox/html5.svg" width="72" height="72" alt="HTML" title="HTML · 1.5% · 57.9 KB">
+  <img src="./assets/toolbox/typescript.svg" width="72" height="72" alt="TypeScript" title="TypeScript · 69.2% · 2.7 MB">
+  <img src="./assets/toolbox/javascript.svg" width="72" height="72" alt="JavaScript" title="JavaScript · 16.5% · 662.2 KB">
+  <img src="./assets/toolbox/css.svg" width="72" height="72" alt="CSS" title="CSS · 10.2% · 408.1 KB">
+  <img src="./assets/toolbox/html5.svg" width="72" height="72" alt="HTML" title="HTML · 1.4% · 57.9 KB">
   <img src="./assets/toolbox/python.svg" width="72" height="72" alt="Python" title="Python · 1.0% · 40.4 KB">
   <img src="./assets/toolbox/postgresql.svg" width="72" height="72" alt="PLpgSQL" title="PLpgSQL · 0.6% · 23.1 KB">
-  <img src="./assets/toolbox/shell.svg" width="72" height="72" alt="Shell" title="Shell · 0.5% · 17.6 KB">
+  <img src="./assets/toolbox/shell.svg" width="72" height="72" alt="Shell" title="Shell · 0.4% · 17.6 KB">
   <img src="./assets/toolbox/openjdk.svg" width="72" height="72" alt="Java" title="Java · 0.3% · 11.2 KB">
   <img src="./assets/toolbox/cuda.svg" width="72" height="72" alt="Cuda" title="Cuda · 0.2% · 6.2 KB">
   <img src="./assets/toolbox/cplusplus.svg" width="72" height="72" alt="C++" title="C++ · 0.1% · 3.1 KB">
   <img src="./assets/toolbox/docker.svg" width="72" height="72" alt="Dockerfile" title="Dockerfile · &lt;0.1% · 833 B">
   <img src="./assets/toolbox/powershell.svg" width="72" height="72" alt="PowerShell" title="PowerShell · &lt;0.1% · 750 B">
 </p>
-<sub>Detected from GitHub Linguist bytes across 21 public repositories. Hover any badge for its live share and byte count.</sub>
+<sub>Detected from GitHub Linguist bytes across 22 public repositories. Hover any badge for its live share and byte count.</sub>
 <!-- GENERATED:TOOLBOX:END -->
 ---
 

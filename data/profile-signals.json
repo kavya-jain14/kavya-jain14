@@ -1,107 +1,107 @@
 {
-  "generatedAt": "2026-12-17T09:59:56.936Z",
+  "generatedAt": "2026-12-18T09:46:59.844Z",
   "username": "kavya-jain14",
   "repositoryScope": "public, owned, non-fork repositories",
-  "languageRepositoryCount": 21,
+  "languageRepositoryCount": 22,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 2699546,
-      "share": 0.6817785998660458
+      "bytes": 2839090,
+      "share": 0.6924535444009869
     },
     {
       "name": "JavaScript",
-      "bytes": 677167,
-      "share": 0.17102059721726937
+      "bytes": 678103,
+      "share": 0.16538920070126076
     },
     {
       "name": "CSS",
       "bytes": 417892,
-      "share": 0.10553990287819567
+      "share": 0.10192378423255946
     },
     {
       "name": "HTML",
       "bytes": 59303,
-      "share": 0.014977154050294426
+      "share": 0.014463991118144098
     },
     {
       "name": "Python",
       "bytes": 41406,
-      "share": 0.010457211955659764
+      "share": 0.010098916011633046
     },
     {
       "name": "PLpgSQL",
       "bytes": 23662,
-      "share": 0.00597591047903254
+      "share": 0.005771157577821116
     },
     {
       "name": "Shell",
       "bytes": 17989,
-      "share": 0.004543176976050898
+      "share": 0.004387513890094838
     },
     {
       "name": "Java",
       "bytes": 11451,
-      "share": 0.0028919850771448575
+      "share": 0.0027928968567166594
     },
     {
       "name": "Cuda",
       "bytes": 6370,
-      "share": 0.001608762985015522
+      "share": 0.0015536418633556128
     },
     {
       "name": "C++",
       "bytes": 3195,
-      "share": 0.0008069070230964823
+      "share": 0.0007792599298934353
     },
     {
       "name": "Dockerfile",
       "bytes": 833,
-      "share": 0.00021037669804049131
+      "share": 0.00020316855136188783
     },
     {
       "name": "PowerShell",
       "bytes": 750,
-      "share": 0.00018941479415410383
+      "share": 0.0001829248661721679
     }
   ],
-  "totalLanguageBytes": 3959564,
+  "totalLanguageBytes": 4100044,
   "workingLanguages": [
     {
       "label": "TypeScript",
-      "bytes": 2699546,
-      "share": 0.6817785998660458,
+      "bytes": 2839090,
+      "share": 0.6924535444009869,
       "value": 0.98
     },
     {
       "label": "JavaScript",
-      "bytes": 677167,
-      "share": 0.17102059721726937,
-      "value": 0.6405739602834866
+      "bytes": 678103,
+      "share": 0.16538920070126076,
+      "value": 0.6323281772690754
     },
     {
       "label": "CSS",
       "bytes": 417892,
-      "share": 0.10553990287819567,
-      "value": 0.5675442213910603
+      "share": 0.10192378423255946,
+      "value": 0.5608863527713559
     },
     {
       "label": "HTML",
       "bytes": 59303,
-      "share": 0.014977154050294426,
-      "value": 0.4007863873905286
+      "share": 0.014463991118144098,
+      "value": 0.398278306586496
     },
     {
       "label": "Python",
       "bytes": 41406,
-      "share": 0.010457211955659764,
-      "value": 0.38421611161166463
+      "share": 0.010098916011633046,
+      "value": 0.38212038401995085
     },
     {
       "label": "PLpgSQL",
       "bytes": 23662,
-      "share": 0.00597591047903254,
-      "value": 0.3636633183244522
+      "share": 0.005771157577821116,
+      "value": 0.3620790493497952
     }
   ],
   "engineeringRange": [
@@ -111,23 +111,23 @@
     },
     {
       "label": "FRONTEND",
-      "value": 0.8410801385941922
+      "value": 0.8410908404738766
     },
     {
       "label": "BACKEND",
-      "value": 0.8315416878393205
+      "value": 0.8315458987155193
     },
     {
       "label": "DATA",
-      "value": 0.7772945617154123
+      "value": 0.7773023693303527
     },
     {
       "label": "RELIABILITY",
-      "value": 0.7854993165169772
+      "value": 0.7854997605799814
     },
     {
       "label": "AI FLOW",
-      "value": 0.6851206178579718
+      "value": 0.685134121879708
     }
   ],
   "projectSignals": [
@@ -137,8 +137,8 @@
       "pushedAt": "2026-10-30T04:42:59Z",
       "commitCount": 10,
       "languageBytes": 423866,
-      "ageDays": 48,
-      "signal": 0.7860519118728061
+      "ageDays": 49,
+      "signal": 0.7850407220208846
     },
     {
       "id": "trishul",
@@ -146,8 +146,8 @@
       "pushedAt": "2026-10-25T19:09:42Z",
       "commitCount": 29,
       "languageBytes": 746267,
-      "ageDays": 53,
-      "signal": 0.918043042722922
+      "ageDays": 54,
+      "signal": 0.9170502146449845
     },
     {
       "id": "mira",
@@ -155,8 +155,8 @@
       "pushedAt": "2026-10-30T04:45:01Z",
       "commitCount": 27,
       "languageBytes": 245448,
-      "ageDays": 48,
-      "signal": 0.8932789920349776
+      "ageDays": 49,
+      "signal": 0.8922677962337157
     },
     {
       "id": "socrates",
@@ -164,8 +164,8 @@
       "pushedAt": "2026-07-24T16:30:25Z",
       "commitCount": 5,
       "languageBytes": 249415,
-      "ageDays": 146,
-      "signal": 0.6182004172056197
+      "ageDays": 147,
+      "signal": 0.6175268440393877
     },
     {
       "id": "counselflow",
@@ -173,8 +173,8 @@
       "pushedAt": "2026-10-30T04:46:44Z",
       "commitCount": 9,
       "languageBytes": 588185,
-      "ageDays": 48,
-      "signal": 0.7801428636243511
+      "ageDays": 49,
+      "signal": 0.7791316628002581
     },
     {
       "id": "papertrade",
@@ -182,20 +182,20 @@
       "pushedAt": "2026-10-30T04:43:03Z",
       "commitCount": 35,
       "languageBytes": 475183,
-      "ageDays": 48,
-      "signal": 0.9370492874618207
+      "ageDays": 49,
+      "signal": 0.9360380974148393
     }
   ],
   "metrics": {
     "current": {
-      "publicRepos": 22,
-      "contributions": 485,
+      "publicRepos": 23,
+      "contributions": 479,
       "activeWeeks": 35,
       "flagshipSystems": 4
     },
     "previous": {
       "publicRepos": 22,
-      "contributions": 486,
+      "contributions": 485,
       "activeWeeks": 35,
       "flagshipSystems": 4
     }
