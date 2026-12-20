@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- GENERATED:STATUS:START -->
-<p align="center"><a href="https://github.com/kavya-jain14/PAPER_TRADE/commit/79a14ed3b9e6c3d7fd1c46d6f93c29629442dd18" title="Latest default-branch activity across 6 selected repositories; all authors. 0 commits in the last 7 days through 2026-12-19T09:22:10.674Z."><code>$ open to software engineering internships · latest work: PAPERTRADE</code></a></p>
+<p align="center"><a href="https://github.com/kavya-jain14/PAPER_TRADE/commit/79a14ed3b9e6c3d7fd1c46d6f93c29629442dd18" title="Latest default-branch activity across 6 selected repositories; all authors. 0 commits in the last 7 days through 2026-12-20T09:30:09.175Z."><code>$ open to software engineering internships · latest work: PAPERTRADE</code></a></p>
 <!-- GENERATED:STATUS:END -->
 
 <picture>
@@ -226,9 +226,9 @@
 
 <!-- GENERATED:TOOLBOX:START -->
 <p align="center">
-  <img src="./assets/toolbox/typescript.svg" width="72" height="72" alt="TypeScript" title="TypeScript · 69.2% · 2.7 MB">
-  <img src="./assets/toolbox/javascript.svg" width="72" height="72" alt="JavaScript" title="JavaScript · 16.5% · 662.2 KB">
-  <img src="./assets/toolbox/css.svg" width="72" height="72" alt="CSS" title="CSS · 10.2% · 408.1 KB">
+  <img src="./assets/toolbox/typescript.svg" width="72" height="72" alt="TypeScript" title="TypeScript · 69.5% · 2.7 MB">
+  <img src="./assets/toolbox/javascript.svg" width="72" height="72" alt="JavaScript" title="JavaScript · 16.4% · 662.2 KB">
+  <img src="./assets/toolbox/css.svg" width="72" height="72" alt="CSS" title="CSS · 10.1% · 408.1 KB">
   <img src="./assets/toolbox/html5.svg" width="72" height="72" alt="HTML" title="HTML · 1.4% · 57.9 KB">
   <img src="./assets/toolbox/python.svg" width="72" height="72" alt="Python" title="Python · 1.0% · 40.4 KB">
   <img src="./assets/toolbox/postgresql.svg" width="72" height="72" alt="PLpgSQL" title="PLpgSQL · 0.6% · 23.1 KB">
